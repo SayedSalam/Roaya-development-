@@ -218,7 +218,7 @@ function Login({ C, t, onLogin }) {
           <p className="mt-1 text-sm" style={{ color: C.sub }}>{t.login.sub}</p>
 
           <div className="mt-6 space-y-4">
-            <Field C={C} icon={Mail} label={t.login.email} placeholder="hatem@wsla.io" />
+            <Field C={C} icon={Mail} label={t.login.email} placeholder="sayedsalam@gmail.com" />
             <Field C={C} icon={Lock} label={t.login.pass} placeholder="••••••••" type="password" />
             <div className="flex items-center justify-between text-sm">
               <label className="flex items-center gap-2" style={{ color: C.sub }}>
@@ -304,8 +304,8 @@ function Sidebar({ C, t, route, setRoute, collapsed, mobileOpen, setMobileOpen }
             <Avatar hue={210} name="Hatem Badran" size={36} />
             {!collapsed && (
               <div className="min-w-0">
-                <div className="truncate text-sm font-semibold" style={{ color: C.text }}>Hatem Badran</div>
-                <div className="truncate text-xs" style={{ color: C.sub }}>Super Admin</div>
+                <div className="truncate text-sm font-semibold" style={{ color: C.text }}>Sayed Salam</div>
+                <div className="truncate text-xs" style={{ color: C.sub }}> Admin</div>
               </div>
             )}
           </div>
